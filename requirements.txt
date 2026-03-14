@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai-whisper
+groq
+python-dotenv
+gTTS
+pyttsx3
+langdetect
+indic-transliteration
