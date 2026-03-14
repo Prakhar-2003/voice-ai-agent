@@ -1,6 +1,6 @@
 
 # Real-Time Multilingual Voice AI Agent
-![System Architecture](architecture.png) 
+
 
 This project implements a **voice-based AI agent for clinical appointment booking**.  
 The agent accepts **voice input**, processes it using AI, and responds with a **voice reply**.
